@@ -1,0 +1,12 @@
+[
+  {"author": "Пушкин А.С.", "title": "Евгений Онегин", "year": 1833, "genre": "роман в стихах", "is_read": true, "rating": 5},
+  {"author": "Лермонтов М.Ю.", "title": "Герой нашего времени", "year": 1840, "genre": "роман", "is_read": true, "rating": 4},
+  {"author": "Гоголь Н.В.", "title": "Мёртвые души", "year": 1842, "genre": "поэма", "is_read": false, "rating": 0},
+  {"author": "Достоевский Ф.М.", "title": "Преступление и наказание", "year": 1866, "genre": "роман", "is_read": true, "rating": 5},
+  {"author": "Достоевский Ф.М.", "title": "Идиот", "year": 1869, "genre": "роман", "is_read": false, "rating": 0},
+  {"author": "Толстой Л.Н.", "title": "Война и мир", "year": 1869, "genre": "роман", "is_read": false, "rating": 0},
+  {"author": "Чехов А.П.", "title": "Вишнёвый сад", "year": 1904, "genre": "пьеса", "is_read": true, "rating": 4},
+  {"author": "Оруэлл Дж.", "title": "1984", "year": 1949, "genre": "антиутопия", "is_read": true, "rating": 5},
+  {"author": "Стругацкие А. и Б.", "title": "Понедельник начинается в субботу", "year": 1965, "genre": "фантастика", "is_read": false, "rating": 0},
+  {"author": "Булгаков М.А.", "title": "Мастер и Маргарита", "year": 1967, "genre": "роман", "is_read": true, "rating": 5}
+]
