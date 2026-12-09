@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.vscode/
+data/report.txt
+data/books_broken.json
